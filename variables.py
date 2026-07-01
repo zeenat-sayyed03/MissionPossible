@@ -1,3 +1,1 @@
-c = a
-a = b
-b = c
+print("soham is very annoying")
